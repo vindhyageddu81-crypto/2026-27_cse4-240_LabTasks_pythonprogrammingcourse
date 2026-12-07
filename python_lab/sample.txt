@@ -1,0 +1,4 @@
+Python is a popular, high-level, general-purpose programming language known for its simple and readable syntax.
+ Created by Guido van Rossum and first released in 1991,
+  it is designed to look like plain English, 
+  making it easy for beginners to learn and fast for developers to write.
